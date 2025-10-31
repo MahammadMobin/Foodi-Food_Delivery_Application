@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BottomNavTextStyle">
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="ColorfulActiveIndicator">
+        <item name="android:color">#33FF6B35</item>
+        <item name="android:width">56dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+    <style name="CompactNavText">
+        <item name="android:textSize">10sp</item>
+    </style>
+
+</resources>
+

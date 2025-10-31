@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="7dp"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="5dp"
+    app:cardBackgroundColor="@color/card_bg"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Main Image with rounded corners overlay -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="155dp"
+            android:background="@drawable/image_placeholder_mask">
+
+            <ImageView
+                android:id="@+id/proImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:background="@drawable/image_placeholder_mask" />
+
+            <!-- Gradient badge and discount container on top-left -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_margin="12dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/badgeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="24dp"
+                    android:paddingHorizontal="12dp"
+                    android:gravity="center"
+                    android:background="@drawable/gradient_badge_bg"
+                    android:text="FOODI"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:elevation="2dp"
+                    android:letterSpacing="0.1"/>
+
+                <TextView
+                    android:id="@+id/discountTag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="8dp"
+                    android:paddingHorizontal="8dp"
+                    android:gravity="center"
+                    android:background="@drawable/green_badge_bg"
+                    android:text="Flat 15% OFF"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp"
+                    android:letterSpacing="0.05"/>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/proName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="14dp"
+            android:layout_marginTop="12dp"
+            android:text="Kacchi Bhai - Mirpur 10"
+            android:textColor="@color/primary_text"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <!-- Rating and Distance -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Star icon and rating -->
+            <TextView
+                android:id="@+id/ratingText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_star"
+                android:drawablePadding="4dp"
+                android:text="4.2"
+                android:textColor="@color/star_orange"
+                android:textStyle="bold"
+                android:textSize="13sp" />
+
+            <!-- Distance -->
+            <TextView
+                android:id="@+id/distanceText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:drawableStart="@drawable/ic_distance"
+                android:drawablePadding="4dp"
+                android:text="1.47 km"
+                android:textColor="@color/secondary_text"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- Category -->
+        <TextView
+            android:id="@+id/categoryText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="4dp"
+            android:text="Biryani"
+            android:textColor="@color/secondary_text"
+            android:textSize="13sp" />
+
+        <!-- Delivery Time and Fee -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="14dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="14dp"
+            android:orientation="horizontal">
+
+            <!-- Time -->
+            <TextView
+                android:id="@+id/deliveryTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="29-40 mins"
+                android:textColor="@color/secondary_text"
+                android:textSize="13sp"
+                android:drawableStart="@drawable/ic_time"
+                android:drawablePadding="4dp"/>
+
+            <!-- Fee -->
+            <TextView
+                android:id="@+id/deliveryFee"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="৳45 Delivery Fee"
+                android:textColor="@color/secondary_text"
+                android:textSize="13sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="84dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp"
+    android:gravity="center"
+    android:background="@drawable/cuisine_card_bg">
+
+    <!-- Shadowed & rounded image with border -->
+    <FrameLayout
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center"
+        android:elevation="4dp"
+        android:background="@drawable/cuisine_image_circle">
+
+        <ImageView
+            android:id="@+id/cuisineImage"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:background="@drawable/cuisine_image_innercircle"
+            android:src="@drawable/ic_launcher_background"
+            android:contentDescription="Cuisine"/>
+    </FrameLayout>
+
+    <!-- Name below in bold, modern font -->
+    <TextView
+        android:id="@+id/cuisineName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Cuisine"
+        android:textColor="@color/primary_text1"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAlignment="center"
+        android:fontFamily="sans-serif-medium"/>
+</LinearLayout>

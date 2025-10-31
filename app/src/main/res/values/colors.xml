@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_text">#1a1a1a</color>
+    <color name="secondary_text">#666666</color>
+    <color name="accent_color">#6366f1</color>
+    <color name="card_background">#ffffff</color>
+    <color name="input_stroke">#e0e0e0</color>
+    <color name="hint_color">#9ca3af</color>
+    <color name="input_text">#374151</color>
+    <color name="icon_tint">#6b7280</color>
+    <color name="button_gradient_start">#6366f1</color>
+    <color name="checkbox_tint">#6366f1</color>
+    <color name="divider_color">#e5e7eb</color>
+    <color name="social_button_stroke">#d1d5db</color>
+    <color name="social_button_text">#4b5563</color>
+    <color name="overlay_color">#000000</color>
+    <color name="nav_ripple_color">#332196F3</color>
+    <color name="colorful_ripple">#33FF6B35</color>
+    <color name="nav_active_primary">#FF6B35</color>
+    <color name="nav_active_secondary">#4ECDC4</color>
+    <color name="nav_active_accent">#45B7D1</color>
+    <color name="nav_active_success">#96CEB4</color>
+    <color name="nav_active_warning">#FFEAA7</color>
+    <color name="nav_home_active">#FF6B35</color>       <!-- Orange -->
+    <color name="nav_search_active">#4ECDC4</color>      <!-- Teal -->
+    <color name="nav_favorites_active">#45B7D1</color>   <!-- Blue -->
+    <color name="nav_profile_active">#96CEB4</color>     <!-- Green -->
+    <color name="nav_inactive">#9E9E9E</color>
+    <color name="card_bg">#FFFFFFFF</color>
+
+    <color name="btn_gradient_start">#FF6B35</color>   <!-- deep-orange -->
+    <color name="btn_gradient_end">#FF8E53</color>
+    <color name="qty_btn_bg">#F3F4F6</color>
+
+    <color name="star_orange">#FFB300</color>
+    <color name="badge_gradient_start">#F857A6</color>
+    <color name="badge_gradient_end">#FF5858</color>
+    <color name="badge_green">#40C057</color>
+
+    <color name="badge_orange">#FFA533</color>
+
+    <color name="primary_text1">#263238</color>
+
+
+    <color name="foodi_badge_start">#FF6B35</color>
+    <color name="foodi_badge_end">#FF8E53</color>
+    <color name="discount_badge_start">#4CAF50</color>
+    <color name="discount_badge_end">#388E3C</color>
+    <color name="delivery_time_bg">#FF6B35</color>
+
+    <color name="primary_text2">#212121</color>      <!-- Dark charcoal -->
+    <color name="secondary_text2">#757575</color>    <!-- Medium gray -->
+    <color name="error_red">#D32F2F</color>         <!-- For delete icon -->
+
+    <color name="primary_text3">#1F2937</color>           <!-- Dark slate gray -->
+    <color name="secondary_text3">#6B7280</color>         <!-- Medium gray -->
+    <color name="accent">#EF4444</color>                 <!-- Vivid red accent -->
+    <color name="background_light">#F9FAFB</color>       <!-- Very light background -->
+    <color name="card_bg2">#FFFFFF</color>
+    <color name="rating_star">#FBBF24</color>
+
+
+
+
+
+    <color name="accent_red">#D32F2F</color>
+    <color name="red_500">#F44336</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_400">#9CA3AF</color>
+
+    <color name="accent_orange">#FF6B35</color>
+    <color name="primary_accent">#EF4444</color>
+
+    <!-- Bright gold for stars -->
+
+
+
+
+
+
+
+
+    <!-- Gray -->
+
+
+
+</resources>

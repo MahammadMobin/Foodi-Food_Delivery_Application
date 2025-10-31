@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="340dp"
+    android:layout_height="160dp"
+    android:layout_marginStart="2dp"
+    android:layout_marginEnd="2dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="7dp"
+    android:background="@android:color/transparent"
+    app:cardUseCompatPadding="true"
+    app:cardBackgroundColor="@android:color/white">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Rounded Image with clipped corner and subtle shadow -->
+        <ImageView
+            android:id="@+id/promotionBanner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@drawable/promo_banner_mask"
+            android:contentDescription="Promotion Banner" />
+
+        <!-- Optional overlay gradient for text contrast -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/banner_gradient_overlay"
+            android:alpha="0.18" />
+
+        <!-- Optional overlay badge/text -->
+        <!--
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:background="@drawable/banner_badge_bg"
+            android:paddingVertical="4dp"
+            android:paddingHorizontal="12dp"
+            android:text="PROMO"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:elevation="2dp"
+            android:letterSpacing="0.08" />
+        -->
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

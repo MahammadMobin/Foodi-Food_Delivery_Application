@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EA</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="category_image_description">Category image</string>
+    <string name="category_discount_description">Discount percentage</string>
+    <string name="category_title_description">Category title</string>
+    <string name="category_subtitle_description">Category subtitle</string>
+
+    <string name="cuisine_image_description">Cuisine image</string>
+    <string name="cuisine_name_description">Cuisine name</string>
+    <string name="flame_icon_description">Flame icon indicating discount</string>
+</resources>
